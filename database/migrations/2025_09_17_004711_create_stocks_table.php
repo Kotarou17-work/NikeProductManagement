@@ -14,10 +14,10 @@ return new class extends Migration
         Schema::create('stocks', function (Blueprint $table) {
             $table->id();
             $table->foreignId('product_id')->constrained()->onDelete('cascade'); // 外部キー
-        $table->decimal('size', 3, 1); // サイズ
-        $table->string('location'); // 格納場所
-        $table->integer('front_stock')->default(0); // 表の在庫数
-        $table->integer('back_stock')->default(0); // 裏の在庫数
+            $table->decimal('size', 3, 1); // サイズ
+            $table->string('location'); // 格納場所
+            $table->integer('front_stock')->default(0); // 表の在庫数
+            $table->integer('back_stock')->default(0); // 裏の在庫数
             $table->timestamps();
         });
     }

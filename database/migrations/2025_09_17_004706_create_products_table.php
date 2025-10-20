@@ -14,10 +14,10 @@ return new class extends Migration
         Schema::create('products', function (Blueprint $table) {
             $table->id();
             $table->string('product_number')->unique(); // 品番
-        $table->string('name'); // 商品名
-        $table->string('gender'); // 性別
-        $table->string('color'); // カラー
-        $table->string('image_url')->nullable(); // 商品画像URL
+            $table->string('name'); // 商品名
+            $table->string('gender'); // 性別
+            $table->string('color'); // カラー
+            $table->string('image_url')->nullable(); // 商品画像URL
             $table->timestamps();
         });
     }
